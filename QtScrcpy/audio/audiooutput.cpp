@@ -114,8 +114,8 @@ void AudioOutput::startAudioOutput()
     }
 
     QAudioFormat format;
-    format.setSampleRate(48000);
-    format.setChannelCount(2);
+    format.setSampleRate(24000);
+    format.setChannelCount(1);
     format.setSampleSize(16);
     format.setCodec("audio/pcm");
     format.setByteOrder(QAudioFormat::LittleEndian);
